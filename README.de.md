@@ -27,66 +27,46 @@ Die Bilder zeigen die englische Fassung; auf Deutsch heißen die Modi Abenteurer
 
 ### In allen Modi
 
-- **Spielstandauswahl mit drei Dateien** wie früher. Jede Datei zeigt ein Foto vom Ort, den Ortsnamen, die Zahl der
-  Game Over, den Modus, die Herzen in der Farbe des Modus und das Triforce (silbern nach Ganon, golden, wenn man es
-  ohne ein einziges Game Over geschafft hat). Ein neues Spiel öffnet die Wahl **Abenteurer, Held, Legende** mit den
-  Regeln jedes Modus. Löschen fragt zweimal nach, in Rot.
-- **Navi wohnt in der Spielstandauswahl.** Sie sitzt an der gewählten Datei und folgt der Auswahl. Lässt man das Menü
-  30 Sekunden in Ruhe, schläft es ein: Navi fliegt los und spielt – rund hundert kleine Nummern, von Schleifen und
-  Bildern aus Feenstaub (Triforce, Okarina, Masterschwert …) bis zu großen Nummern wie Achterbahn, Riesenrad,
-  Dampfer, Heißluftballon, Leuchtturm, Lagerfeuer und Geburtstagskuchen. Jede Nummer zeigt sie einmal pro Runde und
-  merkt sich, wo sie war, auch über einen Neustart. Jede Taste weckt das Menü wieder, ohne etwas zu verstellen.
-- **Game Over wird gezählt**, je Datei, und lässt sich nicht umgehen: Wer das Spiel beim Sterben schließt, bekommt
-  es beim nächsten Start nachgezählt. Eine Fee in der Flasche rettet weiter ohne Zählung.
-- **Drei Modi**: Abenteurer ist das Spiel, wie Nintendo es gemacht hat; Held und Legende stehen unten. Die Herzen
-  oben links zeigen den Modus: rot, rosa, blau.
-- **Ohne amiibo und Zelda Notes**: ihre Optionszeilen, der amiibo-Gegenstand, das Geschenk der Eule und die Auswahl
-  „ZELDA NOTES“ in den Läden sind weg. Dafür liegen im Inventar fünf Flaschen mittig.
-- **Schlafen nur zu Hause** im Kokiri-Wald und in Impas Haus. Die anderen Betten gibt es nicht mehr.
-- **Der große Monstersaal ohne grünen Wirbel**: Man kommt weiter über Navi am Bett hinein; nur der grüne
-  Wirbel über den Betten ist weg. In Held und Legende kündigt die Eule auf der Steppe den Saal nicht mehr an, und
-  das Betreten heilt nicht; im Abenteurer ist beides wie bei Nintendo.
+- **Dateiauswahl mit drei Dateien** wie früher: Jede zeigt ein Bild vom Ort, den Ortsnamen, die Game Over, den
+  Modus, die Herzen und das Triforce (silbern nach Ganon, golden ohne ein einziges Game Over). Ein neues Spiel
+  lässt **Abenteurer, Held oder Legende** wählen.
+- **Navi wohnt in der Dateiauswahl.** Lässt man das Menü 30 Sekunden in Ruhe, fängt sie an zu spielen: rund hundert
+  kleine Nummern, von Zeichnungen aus Feenstaub bis zu Achterbahn, Riesenrad und Geburtstagstorte. Jede Taste weckt
+  das Menü wieder.
+- **Game Over werden gezählt**, je Datei, und lassen sich nicht durch Beenden des Spiels umgehen. Eine Fee in der
+  Flasche rettet weiterhin ohne Zählung.
+- **Drei Modi**: Abenteurer ist das Spiel, wie Nintendo es gemacht hat. Die Herzen zeigen den Modus: rot, rosa, blau.
+- **Ohne amiibo und Zelda Notes.** Dafür liegen im Inventar fünf Flaschen mittig.
+- **Schlafen nur zu Hause** im Kokiri-Wald und in Impas Haus.
+- **Der große Monstersaal ohne grünen Wirbel** über den Betten; hinein kommt man weiter über Navi am Bett.
 - **Gleichmäßiger Wind**, kein zufälliger Sturm (die Verlorenen Wälder bleiben original). Nintendo gibt jedem Gebiet
   seine eigene Windstärke von–bis; der Mod hält jedes Gebiet auf seinem eigenen kleinsten Wert. Der Wind ist nicht
   aus: Er ist nie null, Gras, Blätter und Stoff bewegen sich weiter, und die Gebiete unterscheiden sich weiterhin,
   manche haben mehr Wind, manche weniger. Aber das Spiel hat auch keinen gewöhnlichen Regen, nur bei bestimmten
   Ereignissen. Warum also stürmischer Wind? Er machte nur alles unruhig. Ohne ihn wirkt die Welt einfach
   entspannter und schöner.
-- **Regen, den man hört und sieht**: nasse Schritte auf jedem Boden, lauter, je nasser Links Sohlen sind, und kleine
-  Wasserspritzer beim Gehen, Laufen, Springen und Landen mit nassen Sohlen. Auch Boris und der Junge am Friedhof
-  haben nasse Fußabdrücke, Spritzer und nasse Schritte.
-- **Sarias Lied** zeigt in den Verlorenen Wäldern und bei den Goronen keinen grünen Noteneffekt mehr; Nebel und
-  lautere Musik bleiben.
-- **Deutsche Stimmen** (wer deutsch spielt): jede Zeile so laut wie die englische; Darunia etwas lauter.
-- **Nach der Wahl einer Datei** startet Longshot einmal hinter einem schwarzen Bild mit dem kleinen Triforce neu und
-  lädt das Abenteuer. Der Mauszeiger bleibt versteckt, bis man die Maus wirklich bewegt.
-- Die Mod steht in Longshots Liste als **ein Eintrag** und lässt sich dort ausschalten; dann hat man das normale
-  Longshot mit seiner eigenen Speicherliste, und die Spielstände beider Seiten bleiben getrennt.
+- **Regen, den man hört und sieht**: nasse Schritte und kleine Wasserspritzer, bei Link, Boris und dem Jungen am
+  Friedhof.
+- **Sarias Lied** ohne den grünen Noten-Effekt in den Verlorenen Wäldern und bei den Goronen.
+- **Deutsche Stimmen** so laut wie die englischen.
+- **Nach der Dateiwahl** startet Longshot einmal hinter einem schwarzen Bild neu und lädt das Abenteuer.
+- Die Mod ist **ein Eintrag** in Longshots Liste; ausgeschaltet hat man das normale Longshot mit eigenen
+  Spielständen.
 
 ### Nur in Held und Legende
 
-- **Doppelter Schaden** im Helden, **vierfacher** in der Legende.
-- **Keine Herzen zu finden**: Herz-Drops werden zu grünen Rubinen, ebenso die Herzen, die herumliegen, in Krügen, im
-  Gras und in Möbeln stecken. Herzen kaufen geht wie im Original; zwei Herzen in Sarias Zimmer und die im Wasser im
-  Deku-Baum bleiben.
-- **Schlafen regeneriert weder Herzen noch Magie**, und Navi rät nicht mehr zum Ausruhen und lobt es auch nicht.
-- **Keine Händler-Deku-Samen**: Die Samen, die sie herbeirufen, werden zu blauen Rubinen (Schleudermunition bleibt).
-- **Keine Feengedanken in Dungeons**: Hinweise der Fee und die Heilung durch das Lied entfallen an den
-  Dungeonstellen, auch im Königsgrab.
-- **Die sechste Große Fee entfällt**: Ein Fels verschließt ihre Quelle. Hinweise, Karte und Wandteppich sprechen von
-  fünf Feen, und keine Fee zählt ihre verbleibenden Schwestern ab.
-- **Weniger Hilfseinblendungen**: Der Hinweis der A-Taste (Sprechen, Öffnen, Nehmen …) bleibt; von den anderen
-  Tastenhinweisen nur die fürs Reiten und Angeln. Keine Hinweise der Fäden der Zeit.
-- **Verschärfte Zeit- und Punktelimits**: Tauchspiel der Zoras (5 Schuppen in 30 statt 40 Sekunden, später 10 in 60
-  statt 80), Boris' Wettlauf (53 Sekunden statt einer Minute), Malons Hindernislauf (35 statt 40 Sekunden), Biggorons
-  Botengänge (deutlich weniger Zeit) und Bogenschießen zu Pferde (1200 statt 750 Punkte fürs Herzteil, 1600 statt
-  1400 für den Köcher). Die Sätze der Figuren nennen die neuen Zahlen in jeder Sprache.
-- **Wenig Energie ohne Alarm**: kein Warnton und kein rotes Aufblitzen von Link; die Herzen blinken weiter, mit
-  blauem statt rotem Ring.
-- **Kein Sonnenhinweis am Hylia-See**: Das Aufleuchten, das zeigt, wohin man schießen muss, ist unsichtbar; die Sonne
-  beschießen geht wie immer, und das Schild dort spricht vom „ersten Licht“.
-- **Keine lila Flammen an den Zäunen der Nachtschwärmer** auf der Steppe; die Laternen bleiben.
-- **Die Gegner der letzten drei Turmräume kehren zurück**, wenn man das Schloss verlässt.
+- **Doppelter Schaden** in Held, **vierfacher Schaden** in Legende.
+- **Keine Herzen zu finden**: Sie werden zu grünen Rubinen. Herzen kaufen geht weiterhin.
+- **Schlafen und der Monstersaal heilen nicht**, und die Eule kündigt den Saal nicht mehr an.
+- **Keine Händler-Deku-Samen**: Die Samen, die sie herbeirufen, werden zu blauen Rubinen.
+- **Keine Feengedanken in Dungeons**: dort keine Hinweise und keine Heilung durch ein Lied.
+- **Die sechste Große Fee gibt es nicht mehr**: Ein Fels verschließt ihre Quelle.
+- **Weniger Hinweise im Bild**: nur der Hinweis der A-Taste und die fürs Reiten und Angeln.
+- **Strengere Zeit- und Punktegrenzen** beim Tauchspiel der Zoras, Boris' Rennen, Malons Hindernisparcours, den
+  Botengängen für Biggoron und beim Bogenschießen zu Pferd; die Figuren nennen die neuen Zahlen.
+- **Wenig Leben ohne Alarm**: kein Piepen und kein rotes Blinken; die Herzen blinken weiter.
+- **Kein Sonnenhinweis am Hylia-See** und **kein lila Feuer an den Zäunen der Großen Irrlichter**.
+- **Die Gegner der letzten drei Turmräume kommen wieder**, wenn man das Schloss verlässt.
 
 Alles im Einzelnen: `Docs (German)/Projektstand.md` im Paket.
 
