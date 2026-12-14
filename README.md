@@ -40,11 +40,15 @@ Chinese).
   top left show the mode: red, pink, blue.
 - **No amiibo and no Zelda Notes**: their option lines, the amiibo item, the owl's gift and the "ZELDA NOTES" choice
   in the shops are gone. The inventory has its five bottles in the middle instead.
-- **Sleeping only at home** in Kokiri Forest and in Impa's house. The other beds are gone: Lon Lon Ranch has a crate
-  with two green rupees instead, the house at the market a vase with a blue rupee.
-- **The Hall of Fallen Foes without the green swirl**: you still get there through Navi at the bed, and the owl on
-  Hyrule Field still announces it; only the green swirl above the beds is gone.
-- **Steady wind** everywhere at Nintendo's lowest value, no random storms (the Lost Woods stay original).
+- **Sleeping only at home** in Kokiri Forest and in Impa's house. The other beds are gone.
+- **The Hall of Fallen Foes without the green swirl**: you still get there through Navi at the bed; only the green
+  swirl above the beds is gone. In Hero and Legend the owl on Hyrule Field no longer announces the hall, and going
+  in does not heal you; in Adventurer both are as Nintendo made them.
+- **Steady wind**, no random storms (the Lost Woods stay original). Nintendo gives every area its own wind range,
+  from a lowest to a highest value; the mod keeps each area at its own lowest value. The wind is not switched off:
+  it is never zero, grass, leaves and cloth keep moving, and the areas still differ, some with more wind and some
+  with less. But the game has no regular rain either, only in a few events, so why stormy wind? It only made
+  everything restless. Without it the world simply feels calmer and nicer.
 - **Rain you can hear and see**: wet footsteps on every ground, growing with how wet Link's soles are, and small
   splashes when walking, running, jumping and landing with wet soles. Boris and the boy at the graveyard get wet
   footprints, splashes and wet steps too.
