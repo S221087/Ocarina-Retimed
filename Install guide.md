@@ -1,4 +1,4 @@
-# Ocarina Retimed by S221087 for Longshot 4 – Install guide
+# Ocarina Retimed by Saryx22 for Longshot 4 – Install guide
 
 A guide for the person or the AI setting up this mod on a PC. The mod changes *The Legend of Zelda: Ocarina of Time*
 (Switch 2, **game version 2.0.0**) and runs on **Longshot 4** (built and checked on 4.1.0).
