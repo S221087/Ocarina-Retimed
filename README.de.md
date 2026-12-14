@@ -62,7 +62,6 @@ Die Bilder zeigen die englische Fassung; auf Deutsch heißen die Modi Abenteurer
   lädt das Abenteuer. Der Mauszeiger bleibt versteckt, bis man die Maus wirklich bewegt.
 - Die Mod steht in Longshots Liste als **ein Eintrag** und lässt sich dort ausschalten; dann hat man das normale
   Longshot mit seiner eigenen Speicherliste, und die Spielstände beider Seiten bleiben getrennt.
-- **Alles andere ist Nintendos**: Nebel, Wetter, Bewuchs, Sichtweite, Quest-Einblendungen, Cutscene-Skip.
 
 ### Nur in Held und Legende
 
