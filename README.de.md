@@ -46,7 +46,8 @@ Die Bilder zeigen die englische Fassung; auf Deutsch heißen die Modi Abenteurer
   Ereignissen. Warum also stürmischer Wind? Er machte nur alles unruhig. Ohne ihn wirkt die Welt einfach
   entspannter und schöner.
 - **Regen, den man hört und sieht**: nasse Schritte und kleine Wasserspritzer, bei Link, Boris und dem Jungen am
-  Friedhof.
+  Friedhof. Nass wird man mit der Zeit, genau wie bei Nintendo im Original: erst nach 60 Sekunden im Regen ist man
+  ganz nass. Also am Friedhof kurz warten, bevor du nach den Wassereffekten schaust.
 - **Sarias Lied** ohne den grünen Noten-Effekt in den Verlorenen Wäldern und bei den Goronen.
 - **Deutsche Stimmen** so laut wie die englischen.
 - **Nach der Dateiwahl** startet Longshot einmal hinter einem schwarzen Bild neu und lädt das Abenteuer.
