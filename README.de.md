@@ -2,7 +2,7 @@
 
 [English](README.md) · **Deutsch**
 
-**by S221087** · Eine Mod für **The Legend of Zelda: Ocarina of Time** (Nintendo Switch 2, Spielversion 2.0.0)
+**by Saryx22** · Eine Mod für **The Legend of Zelda: Ocarina of Time** (Nintendo Switch 2, Spielversion 2.0.0)
 auf dem PC mit [**Longshot 4**](https://git.magicbean.dev/MagicBeanDev/Longshot).
 
 **Alle 16 Sprachen des Spiels werden unterstützt:** Menü, Regeln und die geänderten Sätze erscheinen in der Sprache,
