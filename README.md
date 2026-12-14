@@ -25,65 +25,42 @@ Chinese).
 
 ### In all modes
 
-- **File select with three files** like in the old days. Each file shows a picture of where you are, the place, the
-  number of Game Overs, the mode, your hearts in the mode's colour and the Triforce (silver after Ganon, golden if
-  you got there without a single Game Over). A new game opens the choice **Adventurer, Hero, Legend** with the rules
-  of each mode. Deleting a file asks twice, in red.
-- **Navi lives in the file select.** She sits on the chosen file and follows your choice. Leave the menu alone for
-  30 seconds and it falls asleep: Navi takes off and plays – about a hundred little acts, from loops and drawings in
-  fairy dust (Triforce, ocarina, Master Sword …) to big numbers such as a roller coaster, a Ferris wheel, a
-  steamboat, a hot-air balloon, a lighthouse, a campfire and a birthday cake. She shows every act once per round and
-  remembers where she was, even after a restart. Any key wakes the menu up again without changing anything.
-- **Game Overs are counted** per file and cannot be dodged: closing the game while Link is dying is counted on the
-  next start. A fairy in a bottle still saves you without a count.
-- **Three modes**: Adventurer is the game as Nintendo made it; Hero and Legend are described below. The hearts at the
-  top left show the mode: red, pink, blue.
-- **No amiibo and no Zelda Notes**: their option lines, the amiibo item, the owl's gift and the "ZELDA NOTES" choice
-  in the shops are gone. The inventory has its five bottles in the middle instead.
-- **Sleeping only at home** in Kokiri Forest and in Impa's house. The other beds are gone.
-- **The Hall of Fallen Foes without the green swirl**: you still get there through Navi at the bed; only the green
-  swirl above the beds is gone. In Hero and Legend the owl on Hyrule Field no longer announces the hall, and going
-  in does not heal you; in Adventurer both are as Nintendo made them.
+- **File select with three files** like in the old days: each shows a picture of where you are, the place, your
+  Game Overs, the mode, your hearts and the Triforce (silver after Ganon, golden without a single Game Over). A new
+  game lets you choose **Adventurer, Hero or Legend**.
+- **Navi lives in the file select.** Leave the menu alone for 30 seconds and she starts to play: about a hundred
+  little acts, from drawings in fairy dust to a roller coaster, a Ferris wheel and a birthday cake. Any key wakes
+  the menu up again.
+- **Game Overs are counted** per file and cannot be dodged by closing the game. A fairy in a bottle still saves you
+  without a count.
+- **Three modes**: Adventurer is the game as Nintendo made it. The hearts show the mode: red, pink, blue.
+- **No amiibo and no Zelda Notes.** The inventory has its five bottles in the middle instead.
+- **Sleeping only at home** in Kokiri Forest and in Impa's house.
+- **The Hall of Fallen Foes without the green swirl** above the beds; you still get there through Navi at the bed.
 - **Steady wind**, no random storms (the Lost Woods stay original). Nintendo gives every area its own wind range,
   from a lowest to a highest value; the mod keeps each area at its own lowest value. The wind is not switched off:
   it is never zero, grass, leaves and cloth keep moving, and the areas still differ, some with more wind and some
   with less. But the game has no regular rain either, only in a few events, so why stormy wind? It only made
   everything restless. Without it the world simply feels calmer and nicer.
-- **Rain you can hear and see**: wet footsteps on every ground, growing with how wet Link's soles are, and small
-  splashes when walking, running, jumping and landing with wet soles. Boris and the boy at the graveyard get wet
-  footprints, splashes and wet steps too.
-- **Saria's song** no longer shows the green note effect in the Lost Woods and at the Gorons; the fog and the louder
-  music stay.
-- **German voices** (for those who play in German): every line as loud as its English counterpart; Darunia a little
-  louder.
-- **After choosing a file** Longshot restarts once behind a black screen with the small Triforce and loads the
-  adventure. The mouse pointer stays hidden until you really move the mouse.
-- The mod is **one entry** in Longshot's mod list and can be switched off there; you then have plain Longshot with
-  its own save list, and both sets of save files stay apart.
+- **Rain you can hear and see**: wet footsteps and small splashes, for Link, Boris and the boy at the graveyard.
+- **Saria's song** without the green note effect in the Lost Woods and at the Gorons.
+- **German voices** as loud as the English ones.
+- **After choosing a file** Longshot restarts once behind a black screen and loads the adventure.
+- The mod is **one entry** in Longshot's mod list; switched off, you have plain Longshot with its own save files.
 
 ### Only in Hero and Legend
 
 - **Double damage** in Hero, **quadruple damage** in Legend.
-- **No hearts to find**: heart drops become green rupees, and so do the hearts lying around, in pots, in grass and in
-  furniture. Buying hearts works as in the original; two hearts in Saria's room and the ones in the water inside the
-  Deku Tree stay.
-- **Sleeping restores neither hearts nor magic**, and Navi no longer advises a rest or praises it afterwards.
-- **No seeds for Business Scrubs**: the seeds that summon them become blue rupees (slingshot ammunition stays).
-- **No fairy thoughts in dungeons**: the fairy's hints and the healing by song are gone at the dungeon spots,
-  including the Royal Family's Tomb.
-- **The sixth Great Fairy is gone**: a rock closes her fountain. Hints, the map and the tapestry speak of five
-  fairies, and no fairy counts her remaining sisters.
-- **Fewer on-screen hints**: the A button's hint (Speak, Open, Take …) stays; of the other button hints only those
-  for riding and fishing. No hints from the Threads of Time.
-- **Tighter time and score limits**: the Zoras' diving game (5 scales in 30 instead of 40 seconds, later 10 in 60
-  instead of 80), Boris' race (53 seconds instead of a minute), Malon's obstacle course (35 instead of 40 seconds),
-  Biggoron's trading errands (clearly less time) and horseback archery (1200 instead of 750 points for the Piece of
-  Heart, 1600 instead of 1400 for the quiver). The characters' sentences name the new numbers in every language.
-- **Low health without the alarm**: no warning beep and no red flashing of Link; the hearts still blink, with a blue
-  ring instead of a red one.
-- **No sun hint at Lake Hylia**: the glow that shows where to shoot is invisible; shooting the sun works as always,
-  and the sign there speaks of "the first light".
-- **No purple flames at the Big Poes' fences** on Hyrule Field; the lanterns stay.
+- **No hearts to find**: they become green rupees. Buying hearts still works.
+- **Sleeping and the Hall of Fallen Foes heal nothing**, and the owl no longer announces the hall.
+- **No seeds for Business Scrubs**: the seeds that summon them become blue rupees.
+- **No fairy thoughts in dungeons**: no hints and no healing by song there.
+- **The sixth Great Fairy is gone**: a rock closes her fountain.
+- **Fewer on-screen hints**: only the A button's hint and those for riding and fishing.
+- **Tighter time and score limits** in the Zoras' diving game, Boris' race, Malon's obstacle course, Biggoron's
+  errands and horseback archery; the characters name the new numbers.
+- **Low health without the alarm**: no beep and no red flashing; the hearts still blink.
+- **No sun hint at Lake Hylia** and **no purple flames at the Big Poes' fences**.
 - **The enemies of the last three tower rooms come back** after you leave the castle.
 
 Every detail (in German): `Docs (German)/Projektstand.md` in the package.
