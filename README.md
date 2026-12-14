@@ -60,7 +60,6 @@ Chinese).
   adventure. The mouse pointer stays hidden until you really move the mouse.
 - The mod is **one entry** in Longshot's mod list and can be switched off there; you then have plain Longshot with
   its own save list, and both sets of save files stay apart.
-- **Everything else is Nintendo's**: fog, weather, plants, view distance, quest messages, cutscene skip.
 
 ### Only in Hero and Legend
 
