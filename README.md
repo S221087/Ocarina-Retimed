@@ -43,6 +43,8 @@ Chinese).
   with less. But the game has no regular rain either, only in a few events, so why stormy wind? It only made
   everything restless. Without it the world simply feels calmer and nicer.
 - **Rain you can hear and see**: wet footsteps and small splashes, for Link, Boris and the boy at the graveyard.
+  Getting wet takes time, exactly as in Nintendo's original: only after 60 seconds in the rain you are completely
+  wet. So wait a moment at the graveyard before you look for the water effects.
 - **Saria's song** without the green note effect in the Lost Woods and at the Gorons.
 - **German voices** as loud as the English ones.
 - **After choosing a file** Longshot restarts once behind a black screen and loads the adventure.
