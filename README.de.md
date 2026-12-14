@@ -42,12 +42,16 @@ Die Bilder zeigen die englische Fassung; auf Deutsch heißen die Modi Abenteurer
   oben links zeigen den Modus: rot, rosa, blau.
 - **Ohne amiibo und Zelda Notes**: ihre Optionszeilen, der amiibo-Gegenstand, das Geschenk der Eule und die Auswahl
   „ZELDA NOTES“ in den Läden sind weg. Dafür liegen im Inventar fünf Flaschen mittig.
-- **Schlafen nur zu Hause** im Kokiri-Wald und in Impas Haus. Die anderen Betten gibt es nicht mehr: Auf der
-  Lon-Lon-Farm steht dafür eine Kiste mit zwei grünen Rubinen, im Haus am Markt eine Vase mit einem blauen.
-- **Der große Monstersaal ohne grünen Wirbel**: Man kommt weiter über Navi am Bett hinein, und die Eule auf der
-  Steppe kündigt ihn weiter an; nur der grüne Wirbel über den Betten ist weg.
-- **Gleichmäßiger Wind** überall auf Nintendos kleinstem Wert, kein zufälliger Sturm (die Verlorenen Wälder bleiben
-  original).
+- **Schlafen nur zu Hause** im Kokiri-Wald und in Impas Haus. Die anderen Betten gibt es nicht mehr.
+- **Der große Monstersaal ohne grünen Wirbel**: Man kommt weiter über Navi am Bett hinein; nur der grüne
+  Wirbel über den Betten ist weg. In Held und Legende kündigt die Eule auf der Steppe den Saal nicht mehr an, und
+  das Betreten heilt nicht; im Abenteurer ist beides wie bei Nintendo.
+- **Gleichmäßiger Wind**, kein zufälliger Sturm (die Verlorenen Wälder bleiben original). Nintendo gibt jedem Gebiet
+  seine eigene Windstärke von–bis; der Mod hält jedes Gebiet auf seinem eigenen kleinsten Wert. Der Wind ist nicht
+  aus: Er ist nie null, Gras, Blätter und Stoff bewegen sich weiter, und die Gebiete unterscheiden sich weiterhin,
+  manche haben mehr Wind, manche weniger. Aber das Spiel hat auch keinen gewöhnlichen Regen, nur bei bestimmten
+  Ereignissen. Warum also stürmischer Wind? Er machte nur alles unruhig. Ohne ihn wirkt die Welt einfach
+  entspannter und schöner.
 - **Regen, den man hört und sieht**: nasse Schritte auf jedem Boden, lauter, je nasser Links Sohlen sind, und kleine
   Wasserspritzer beim Gehen, Laufen, Springen und Landen mit nassen Sohlen. Auch Boris und der Junge am Friedhof
   haben nasse Fußabdrücke, Spritzer und nasse Schritte.
