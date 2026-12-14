@@ -1,5 +1,5 @@
 <#
-Ocarina Retimed by S221087 for Longshot 4: the install in one pass.
+Ocarina Retimed by Saryx22 for Longshot 4: the install in one pass.
 
   powershell -NoProfile -ExecutionPolicy Bypass -File Install.ps1 [-Nup <file.nup>] [-Longshot <Longshot.exe>]
                                                                   [-Target <folder>] [-Language <en-US|de|fr|...>] [-Shader] [-NoQuestions]
@@ -40,7 +40,7 @@ $marke = '[0400486024DEC000][v131072]'                # game version 2.0.0 in th
 $name = '4.1.0-bb'
 $mindest = [version]'4.1'                             # an older build program: not tried with this source code
 
-$titel = 'Ocarina Retimed by S221087'
+$titel = 'Ocarina Retimed by Saryx22'
 $fragen = -not $OhneFragen
 if ($fragen) {
     try { Add-Type -AssemblyName System.Windows.Forms } catch { $fragen = $false }
