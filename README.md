@@ -110,6 +110,10 @@ installer are under the same license. The complete source code is in the package
 the unchanged source of Longshot 4.1.0 and the list of changed files). `libzstd.dll` is Zstandard (BSD license,
 `Mod/Zstandard-License.txt`).
 
-## ☕ Support my work
+## 🗡️ It's dangerous to mod alone!
 
-Ocarina Retimed is free. If you enjoyed your return to Hyrule, you can [buy me a coffee on Ko-fi](https://ko-fi.com/saryx22). Thanks for playing!
+Even the Hero of Time needs a little help on his journey. If you enjoyed your adventure through Hyrule, consider leaving a few Rupees behind.
+
+[☕ Donate a few Rupees](https://ko-fi.com/saryx22)
+
+*You received a Coffee! Your energy is fully restored.*
