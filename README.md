@@ -115,5 +115,3 @@ the unchanged source of Longshot 4.1.0 and the list of changed files). `libzstd.
 Even the Hero of Time needs a little help on his journey. If you enjoyed your adventure through Hyrule, consider leaving a few Rupees behind.
 
 [☕ Donate a few Rupees](https://ko-fi.com/saryx22)
-
-*You received a Coffee! Your energy is fully restored.*
