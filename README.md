@@ -109,3 +109,7 @@ Longshot is under the [GNU General Public License, version 3 or later](LICENSE);
 installer are under the same license. The complete source code is in the package (`Source/source.tar.gz`, with
 the unchanged source of Longshot 4.1.0 and the list of changed files). `libzstd.dll` is Zstandard (BSD license,
 `Mod/Zstandard-License.txt`).
+
+## ☕ Support my work
+
+Ocarina Retimed is free. If you enjoyed your return to Hyrule, you can [buy me a coffee on Ko-fi](https://ko-fi.com/saryx22). Thanks for playing!
